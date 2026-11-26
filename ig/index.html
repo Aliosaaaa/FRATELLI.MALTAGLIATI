@@ -50,7 +50,10 @@ a{color:inherit;text-decoration:none}
   min-height:100svh;display:flex;flex-direction:column}
 
 /* intestazione */
-.marchio{height:5.5rem;width:auto;margin:0 auto}
+/* il logo e' scuro: su questo fondo serve la pastiglia chiara, come sulla brochure */
+.chip{align-self:center;background:var(--crema);border-radius:1rem;padding:.7rem 1.1rem;
+  box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.chip img{height:4.1rem;width:auto;display:block}
 .occhiello{text-align:center;font-size:.66rem;letter-spacing:.28em;font-weight:600;
   color:var(--oro-chiaro);margin-top:1rem;text-transform:uppercase}
 
@@ -108,7 +111,7 @@ h1 .oro{color:var(--oro)}
 .coda .chi{font-size:.74rem;color:#c6a987;margin-top:.85rem;line-height:1.5}
 
 @media (min-height:800px){
-  .marchio{height:6.5rem}
+  .chip img{height:4.8rem}
   .numeri{margin-top:2rem}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -122,7 +125,7 @@ h1 .oro{color:var(--oro)}
 
 <main class="pagina">
 
-  <img class="marchio" src="../assets/img/marchio-progetto-chiaro.png" alt="Salviamo i Castagni" width="454" height="603">
+  <span class="chip"><img src="../assets/img/logo-2026.png" alt="Salviamo i Castagni — Fratelli Maltagliati" width="1600" height="1000"></span>
 
   <p class="occhiello">Svizzera Pesciatina · Toscana</p>
 
