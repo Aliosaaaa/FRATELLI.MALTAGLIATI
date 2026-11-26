@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://static.cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>Adotta un castagno — Salviamo i Castagni</title>
+<meta name="description" content="Un castagneto secolare abbandonato da quarant'anni. Due fratelli lo stanno riportando in vita. Adotta un castagno: porta il tuo nome per un anno.">
+<link rel="canonical" href="https://salviamoicastagni.it/ig/">
+<meta name="robots" content="noindex,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Salviamo i Castagni">
+<meta property="og:title" content="Adotta un castagno — Salviamo i Castagni">
+<meta property="og:description" content="Un castagneto secolare abbandonato da quarant'anni. Due fratelli lo stanno riportando in vita, pianta per pianta.">
+<meta property="og:url" content="https://salviamoicastagni.it/ig/">
+<meta property="og:image" content="https://salviamoicastagni.it/assets/img/cover-bosco-drammatico.jpg">
+<meta name="theme-color" content="#2a1408">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+<link rel="preload" as="image" href="../assets/img/cover-bosco-drammatico.jpg" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Serif:ital,wght@0,400;1,400&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --marrone:#2a1408; --marrone2:#42240d; --verde:#1f3d2d;
+  --oro:#c98a1e; --oro-chiaro:#e8c89a; --crema:#f7efe0; --crema-soft:#f3e4d2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--marrone); color:var(--crema);
+  font-family:'Work Sans',system-ui,-apple-system,sans-serif;
+  line-height:1.5; overflow-x:hidden;
+  -webkit-font-smoothing:antialiased; -webkit-tap-highlight-color:transparent;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+
+/* lo sfondo: la foto del bosco, scurita verso il basso */
+.sfondo{position:fixed;inset:0;z-index:0}
+.sfondo img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.sfondo::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(42,20,8,.45) 0%,rgba(42,20,8,.80) 42%,var(--marrone) 78%)}
+
+.pagina{position:relative;z-index:1;width:100%;max-width:30rem;margin:0 auto;
+  padding:max(1.75rem,env(safe-area-inset-top)) 1.25rem
+          calc(1.75rem + env(safe-area-inset-bottom));
+  min-height:100svh;display:flex;flex-direction:column}
+
+/* intestazione */
+.marchio{height:5.5rem;width:auto;margin:0 auto}
+.occhiello{text-align:center;font-size:.66rem;letter-spacing:.28em;font-weight:600;
+  color:var(--oro-chiaro);margin-top:1rem;text-transform:uppercase}
+
+h1{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;
+  font-size:clamp(2.1rem,10.5vw,2.9rem);line-height:.98;letter-spacing:.005em;
+  text-align:center;margin-top:.7rem;text-wrap:balance;
+  text-shadow:0 2px 18px rgba(0,0,0,.45)}
+h1 .oro{color:var(--oro)}
+
+.sotto{font-family:'Noto Serif',Georgia,serif;font-size:1.02rem;line-height:1.55;
+  text-align:center;color:var(--crema-soft);margin-top:1rem;text-wrap:pretty}
+.sotto strong{color:#fff;font-weight:400;border-bottom:1px solid rgba(201,138,30,.75);
+  padding-bottom:1px}
+
+/* i tre numeri */
+.numeri{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-top:1.6rem;
+  border-top:1px solid rgba(232,200,154,.28);border-bottom:1px solid rgba(232,200,154,.28);
+  padding:.9rem 0}
+.numeri div{text-align:center}
+.numeri b{display:block;font-family:'Anton',sans-serif;font-weight:400;
+  font-size:1.5rem;color:var(--oro);line-height:1}
+.numeri span{display:block;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--oro-chiaro);margin-top:.35rem;line-height:1.3}
+
+/* il bottone */
+.azione{margin-top:1.7rem}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:.75rem;
+  min-height:4rem;padding:1rem 1.15rem;border-radius:.9rem;
+  background:linear-gradient(135deg,#c26a2e 0%,#8a3d0c 100%);
+  color:#fff;box-shadow:0 10px 26px rgba(0,0,0,.4);
+  transition:transform .18s ease,box-shadow .18s ease}
+.cta .t{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;
+  font-size:1.32rem;line-height:1;letter-spacing:.01em}
+.cta .d{display:block;font-family:'Work Sans',sans-serif;font-size:.74rem;font-weight:500;
+  letter-spacing:.04em;opacity:.9;margin-top:.3rem;text-transform:none}
+.cta .q{font-family:'Anton',sans-serif;font-size:1.65rem;line-height:1;white-space:nowrap}
+.cta:active{transform:scale(.985);box-shadow:0 4px 14px rgba(0,0,0,.35)}
+
+.dentro{display:flex;flex-wrap:wrap;gap:.4rem .5rem;justify-content:center;margin-top:.95rem}
+.dentro li{list-style:none;font-size:.76rem;color:var(--crema-soft);
+  background:rgba(247,239,224,.09);border:1px solid rgba(232,200,154,.22);
+  border-radius:999px;padding:.3rem .65rem}
+
+/* le due vie secondarie */
+.altro{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:1.1rem}
+.sec{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:3rem;
+  padding:.7rem .5rem;border-radius:.75rem;font-size:.85rem;font-weight:600;
+  background:rgba(247,239,224,.1);border:1px solid rgba(232,200,154,.28);color:var(--crema)}
+.sec:active{background:rgba(247,239,224,.18)}
+.sec svg{width:1.05rem;height:1.05rem;flex:none;fill:currentColor}
+
+.coda{margin-top:auto;padding-top:1.9rem;text-align:center}
+.coda .sito{font-size:.86rem;color:var(--oro-chiaro);
+  border-bottom:1px solid rgba(194,106,46,.6);padding-bottom:2px}
+.coda .chi{font-size:.74rem;color:#c6a987;margin-top:.85rem;line-height:1.5}
+
+@media (min-height:800px){
+  .marchio{height:6.5rem}
+  .numeri{margin-top:2rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="sfondo" aria-hidden="true">
+  <img src="../assets/img/cover-bosco-drammatico.jpg" alt="" width="1600" height="2382">
+</div>
+
+<main class="pagina">
+
+  <img class="marchio" src="../assets/img/marchio-progetto-chiaro.png" alt="Salviamo i Castagni" width="454" height="603">
+
+  <p class="occhiello">Svizzera Pesciatina · Toscana</p>
+
+  <h1>Un bosco di castagni<br><span class="oro">stava sparendo</span></h1>
+
+  <p class="sotto">Quarant'anni di abbandono. Giacomo e Giulio lo stanno riportando in vita
+  pianta per pianta, a mano, come si faceva quassù.<br>
+  <strong>Tu puoi adottarne una.</strong></p>
+
+  <div class="numeri">
+    <div><b>40</b><span>anni di<br>abbandono</span></div>
+    <div><b>50</b><span>castagni<br>da salvare</span></div>
+    <div><b>1</b><span>anno col<br>tuo nome</span></div>
+  </div>
+
+  <div class="azione">
+    <a class="cta" href="../il-progetto.html#padrino">
+      <span>
+        <span class="t">Adotta un castagno</span>
+        <span class="d">La targhetta col tuo nome resta sull'albero</span>
+      </span>
+      <span class="q">99&thinsp;€</span>
+    </a>
+
+    <ul class="dentro">
+      <li>Targhetta incisa</li>
+      <li>1 kg di farina a pietra</li>
+      <li>1 kg di castagne secche</li>
+      <li>Il tour della lavorazione</li>
+    </ul>
+  </div>
+
+  <div class="altro">
+    <a class="sec" href="https://youtu.be/4LMQMI1n5GY" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      La storia · 4 min
+    </a>
+    <a class="sec" href="https://wa.me/393338260740" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.4A11.94 11.94 0 0012 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.92 11.92 0 005.6 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.4z"/></svg>
+      Scrivici
+    </a>
+  </div>
+
+  <footer class="coda">
+    <a class="sito" href="../index.html">Tutto il progetto su salviamoicastagni.it</a>
+    <p class="chi">Castagneti secolari della Svizzera Pesciatina, sopra Pescia.<br>
+    Preferisci solo <a href="../sostieni.html" style="border-bottom:1px solid rgba(194,106,46,.6)">fare una donazione</a>?</p>
+  </footer>
+
+</main>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a76b0ec168c34e6faf72ae3f30f33e5b"}'></script>
+</body>
+</html>
