@@ -48,9 +48,16 @@ Se le pubblicazioni si spostano:
 
 ---
 
-## 2. In automatico ogni 6 ore — pronto ma spento
+## 2. In automatico ogni 6 ore — manca solo il token
 
-Serve che il profilo diventi **Business** (o Creator) e sia collegato alla
+> **Stato al 15 dicembre 2026.** Il profilo e' stato passato a **Business**,
+> quindi il prerequisito c'e'. Ma i due segreti su GitHub non sono mai stati
+> impostati: la Action gira ogni 6 ore e muore dopo 9 secondi
+> («IG_USER_ID / IG_TOKEN mancanti»), **200 fallimenti di fila, mai un
+> successo**. Per questo la home e' ferma ai sei post del 16-28 ottobre,
+> messi a mano l'ultima volta il 29 ottobre.
+
+Serve che il profilo sia **Business** (o Creator) e collegato alla
 Pagina Facebook. Da quel momento `.github/workflows/social.yml` fa da solo
 quello che oggi fai a mano, e `AGGIORNA SOCIAL.command` non serve più.
 
@@ -79,6 +86,15 @@ GitHub Pages ripubblica  →  assets/social.js riempie la sezione #social
    Instagram diretto, che invece va rinnovato ogni 60 giorni.
 7. `GET /{page-id}?fields=instagram_business_account` → l'**ID numerico**
    dell'account Instagram.
+   👉 I punti 6 e 7 li fa da se' `tools/social_accendi.py`, che in piu'
+   **collauda** il token prima che finisca nei segreti (scadenza, permessi,
+   collegamento alla Pagina). Il token si passa da variabile d'ambiente e
+   non viene mai scritto su disco — il repo e' pubblico:
+
+   ```bash
+   read -rs IG_TOKEN && export IG_TOKEN     # incolli il token, non si vede
+   python3 tools/social_accendi.py
+   ```
 8. GitHub → repo → Settings → Secrets and variables → Actions:
 
 | Segreto      | Valore                          |
